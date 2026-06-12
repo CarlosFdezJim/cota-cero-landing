@@ -1,0 +1,9 @@
+Copyright (c) 2026 Carlos Fernández
+
+Todos los derechos reservados.
+
+Este repositorio contiene una demo web creada únicamente con fines de presentación y evaluación comercial.
+
+No se concede permiso para copiar, reutilizar, modificar, redistribuir, vender, publicar o explotar total o parcialmente el código, diseño, textos, imágenes, estructura, marca o cualquier contenido incluido en este repositorio sin autorización expresa y por escrito del autor.
+
+El acceso público al repositorio no implica cesión de derechos ni licencia de uso.
